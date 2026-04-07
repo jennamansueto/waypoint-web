@@ -1,0 +1,70 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "Error",
+    "noTasks": "No tasks",
+    "created": "Created",
+    "updated": "Updated",
+    "status": "Status",
+    "priority": "Priority",
+    "backToBoard": "Back to board",
+    "projects": "Projects",
+    "taskCount": "{count, plural, one {# task} other {# tasks}} total",
+    "statusLabels": {
+      "todo": "To Do",
+      "in_progress": "In Progress",
+      "done": "Done",
+      "active": "Active",
+      "archived": "Archived",
+      "completed": "Completed"
+    },
+    "priorityLabels": {
+      "low": "low",
+      "medium": "medium",
+      "high": "high",
+      "urgent": "urgent"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of all projects",
+    "loadingProjects": "Loading projects...",
+    "noProjectsTitle": "No projects yet",
+    "noProjectsDescription": "Create your first project to get started.",
+    "createdDate": "Created {date}"
+  },
+  "projectBoard": {
+    "title": "Project Board",
+    "loadingTasks": "Loading tasks...",
+    "columns": {
+      "todo": "To Do",
+      "inProgress": "In Progress",
+      "done": "Done"
+    }
+  },
+  "taskDetail": {
+    "loadingTask": "Loading task...",
+    "errorPrefix": "Error: {message}",
+    "taskNotFound": "Task not found",
+    "commentsTitle": "Comments",
+    "commentsPlaceholder": "Comments are not yet implemented."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace preferences",
+    "general": "General",
+    "workspaceName": "Workspace Name",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "darkModeComingSoon": "Dark mode coming soon.",
+    "language": "Language",
+    "languageLabel": "Display Language"
+  },
+  "header": {
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  }
+}

@@ -1,12 +1,17 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Project } from '../lib/types';
 import { StatusBadge } from './StatusBadge';
+import { useLocaleFormat } from '../hooks/useLocaleFormat';
 
 interface ProjectCardProps {
   project: Project;
 }
 
 export function ProjectCard({ project }: ProjectCardProps) {
+  const { t } = useTranslation();
+  const { formatDate } = useLocaleFormat();
+
   return (
     <Link
       to={`/projects/${project.id}`}
@@ -18,7 +23,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       </div>
       <p className="mt-2 text-sm text-gray-500 line-clamp-2">{project.description}</p>
       <div className="mt-4 text-xs text-gray-400">
-        Created {new Date(project.created_at).toLocaleDateString()}
+        {t('dashboard.createdDate', { date: formatDate(project.created_at) })}
       </div>
     </Link>
   );

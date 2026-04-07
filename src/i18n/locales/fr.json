@@ -1,0 +1,70 @@
+{
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "noTasks": "Aucune tâche",
+    "created": "Créé",
+    "updated": "Mis à jour",
+    "status": "Statut",
+    "priority": "Priorité",
+    "backToBoard": "Retour au tableau",
+    "projects": "Projets",
+    "taskCount": "{count, plural, one {# tâche} other {# tâches}} au total",
+    "statusLabels": {
+      "todo": "À faire",
+      "in_progress": "En cours",
+      "done": "Terminé",
+      "active": "Actif",
+      "archived": "Archivé",
+      "completed": "Terminé"
+    },
+    "priorityLabels": {
+      "low": "basse",
+      "medium": "moyenne",
+      "high": "haute",
+      "urgent": "urgente"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Aperçu de tous les projets",
+    "loadingProjects": "Chargement des projets...",
+    "noProjectsTitle": "Aucun projet pour le moment",
+    "noProjectsDescription": "Créez votre premier projet pour commencer.",
+    "createdDate": "Créé {date}"
+  },
+  "projectBoard": {
+    "title": "Tableau du projet",
+    "loadingTasks": "Chargement des tâches...",
+    "columns": {
+      "todo": "À faire",
+      "inProgress": "En cours",
+      "done": "Terminé"
+    }
+  },
+  "taskDetail": {
+    "loadingTask": "Chargement de la tâche...",
+    "errorPrefix": "Erreur : {message}",
+    "taskNotFound": "Tâche introuvable",
+    "commentsTitle": "Commentaires",
+    "commentsPlaceholder": "Les commentaires ne sont pas encore implémentés."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez les préférences de votre espace de travail",
+    "general": "Général",
+    "workspaceName": "Nom de l'espace de travail",
+    "appearance": "Apparence",
+    "theme": "Thème",
+    "darkModeComingSoon": "Mode sombre bientôt disponible.",
+    "language": "Langue",
+    "languageLabel": "Langue d'affichage"
+  },
+  "header": {
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres"
+  }
+}
