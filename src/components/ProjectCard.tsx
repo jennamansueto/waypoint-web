@@ -1,0 +1,25 @@
+import { Link } from 'react-router-dom';
+import { Project } from '../lib/types';
+import { StatusBadge } from './StatusBadge';
+
+interface ProjectCardProps {
+  project: Project;
+}
+
+export function ProjectCard({ project }: ProjectCardProps) {
+  return (
+    <Link
+      to={`/projects/${project.id}`}
+      className="block bg-white border border-gray-200 rounded-lg p-5 hover:border-brand-300 hover:shadow-md transition-all"
+    >
+      <div className="flex items-start justify-between">
+        <h3 className="text-base font-semibold text-gray-900">{project.name}</h3>
+        <StatusBadge status={project.status} />
+      </div>
+      <p className="mt-2 text-sm text-gray-500 line-clamp-2">{project.description}</p>
+      <div className="mt-4 text-xs text-gray-400">
+        Created {new Date(project.created_at).toLocaleDateString()}
+      </div>
+    </Link>
+  );
+}
