@@ -1,0 +1,70 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "noTasks": "Sin tareas",
+    "created": "Creado",
+    "updated": "Actualizado",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "backToBoard": "Volver al tablero",
+    "projects": "Proyectos",
+    "taskCount": "{count, plural, one {# tarea} other {# tareas}} en total",
+    "statusLabels": {
+      "todo": "Pendiente",
+      "in_progress": "En progreso",
+      "done": "Hecho",
+      "active": "Activo",
+      "archived": "Archivado",
+      "completed": "Completado"
+    },
+    "priorityLabels": {
+      "low": "baja",
+      "medium": "media",
+      "high": "alta",
+      "urgent": "urgente"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de todos los proyectos",
+    "loadingProjects": "Cargando proyectos...",
+    "noProjectsTitle": "Aún no hay proyectos",
+    "noProjectsDescription": "Crea tu primer proyecto para comenzar.",
+    "createdDate": "Creado {date}"
+  },
+  "projectBoard": {
+    "title": "Tablero del proyecto",
+    "loadingTasks": "Cargando tareas...",
+    "columns": {
+      "todo": "Pendiente",
+      "inProgress": "En progreso",
+      "done": "Hecho"
+    }
+  },
+  "taskDetail": {
+    "loadingTask": "Cargando tarea...",
+    "errorPrefix": "Error: {message}",
+    "taskNotFound": "Tarea no encontrada",
+    "commentsTitle": "Comentarios",
+    "commentsPlaceholder": "Los comentarios aún no están implementados."
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Administra las preferencias de tu espacio de trabajo",
+    "general": "General",
+    "workspaceName": "Nombre del espacio de trabajo",
+    "appearance": "Apariencia",
+    "theme": "Tema",
+    "darkModeComingSoon": "Modo oscuro próximamente.",
+    "language": "Idioma",
+    "languageLabel": "Idioma de visualización"
+  },
+  "header": {
+    "dashboard": "Panel",
+    "settings": "Configuración"
+  }
+}
