@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "settings": "Configuración"
+  },
+  "sidebar": {
+    "projects": "Proyectos"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de todos los proyectos",
+    "loadingProjects": "Cargando proyectos...",
+    "noProjectsTitle": "Aún no hay proyectos",
+    "noProjectsSubtitle": "Crea tu primer proyecto para comenzar.",
+    "created": "Creado {{date}}"
+  },
+  "projectBoard": {
+    "title": "Tablero del Proyecto",
+    "taskCount": "{{count}} tarea en total",
+    "taskCount_other": "{{count}} tareas en total",
+    "taskCountFiltered": "{{filtered}} de {{total}} tarea",
+    "taskCountFiltered_other": "{{filtered}} de {{total}} tareas",
+    "loadingTasks": "Cargando tareas...",
+    "searchPlaceholder": "Buscar tareas...",
+    "allPriorities": "Todas las prioridades",
+    "allAssignees": "Todos los asignados",
+    "clearFilters": "Limpiar filtros",
+    "noTasks": "Sin tareas"
+  },
+  "columns": {
+    "todo": "Por hacer",
+    "in_progress": "En progreso",
+    "done": "Hecho"
+  },
+  "taskDetail": {
+    "backToBoard": "Volver al tablero",
+    "loadingTask": "Cargando tarea...",
+    "errorPrefix": "Error: {{message}}",
+    "notFound": "Tarea no encontrada",
+    "statusLabel": "Estado",
+    "priorityLabel": "Prioridad",
+    "createdLabel": "Creado",
+    "updatedLabel": "Actualizado",
+    "commentsTitle": "Comentarios",
+    "commentsNotImplemented": "Los comentarios aún no están implementados."
+  },
+  "status": {
+    "todo": "Por hacer",
+    "in_progress": "En progreso",
+    "done": "Hecho",
+    "active": "Activo",
+    "archived": "Archivado",
+    "completed": "Completado"
+  },
+  "priority": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "urgent": "Urgente"
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona las preferencias de tu espacio de trabajo",
+    "general": "General",
+    "workspaceName": "Nombre del espacio de trabajo",
+    "appearance": "Apariencia",
+    "theme": "Tema",
+    "darkModeComingSoon": "Modo oscuro próximamente.",
+    "language": "Idioma",
+    "languageDescription": "Selecciona tu idioma preferido."
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français"
+  }
+}

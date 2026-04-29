@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  },
+  "sidebar": {
+    "projects": "Projects"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of all projects",
+    "loadingProjects": "Loading projects...",
+    "noProjectsTitle": "No projects yet",
+    "noProjectsSubtitle": "Create your first project to get started.",
+    "created": "Created {{date}}"
+  },
+  "projectBoard": {
+    "title": "Project Board",
+    "taskCount": "{{count}} task total",
+    "taskCount_other": "{{count}} tasks total",
+    "taskCountFiltered": "{{filtered}} of {{total}} task",
+    "taskCountFiltered_other": "{{filtered}} of {{total}} tasks",
+    "loadingTasks": "Loading tasks...",
+    "searchPlaceholder": "Search tasks...",
+    "allPriorities": "All priorities",
+    "allAssignees": "All assignees",
+    "clearFilters": "Clear filters",
+    "noTasks": "No tasks"
+  },
+  "columns": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "done": "Done"
+  },
+  "taskDetail": {
+    "backToBoard": "Back to board",
+    "loadingTask": "Loading task...",
+    "errorPrefix": "Error: {{message}}",
+    "notFound": "Task not found",
+    "statusLabel": "Status",
+    "priorityLabel": "Priority",
+    "createdLabel": "Created",
+    "updatedLabel": "Updated",
+    "commentsTitle": "Comments",
+    "commentsNotImplemented": "Comments are not yet implemented."
+  },
+  "status": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "done": "Done",
+    "active": "Active",
+    "archived": "Archived",
+    "completed": "Completed"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace preferences",
+    "general": "General",
+    "workspaceName": "Workspace Name",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "darkModeComingSoon": "Dark mode coming soon.",
+    "language": "Language",
+    "languageDescription": "Select your preferred language."
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français"
+  }
+}

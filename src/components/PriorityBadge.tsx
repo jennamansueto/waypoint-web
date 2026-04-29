@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next';
+
 interface PriorityBadgeProps {
   priority: string;
 }
@@ -17,10 +19,12 @@ const priorityIcons: Record<string, string> = {
 };
 
 export function PriorityBadge({ priority }: PriorityBadgeProps) {
+  const { t } = useTranslation();
+
   return (
     <span className={`inline-flex items-center gap-1 text-xs font-medium ${priorityStyles[priority] || 'text-gray-400'}`}>
       <span>{priorityIcons[priority] || '•'}</span>
-      {priority}
+      {t(`priority.${priority}`, priority)}
     </span>
   );
 }
