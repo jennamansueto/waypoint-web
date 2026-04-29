@@ -1,12 +1,14 @@
 import { Link, useLocation } from 'react-router-dom';
-
-const navItems = [
-  { path: '/', label: 'Dashboard' },
-  { path: '/settings', label: 'Settings' },
-];
+import { useTranslation } from 'react-i18next';
 
 export function Header() {
   const location = useLocation();
+  const { t } = useTranslation();
+
+  const navItems = [
+    { path: '/', label: t('nav.dashboard') },
+    { path: '/settings', label: t('nav.settings') },
+  ];
 
   return (
     <header className="bg-white border-b border-gray-200 px-6 py-3 flex items-center justify-between">

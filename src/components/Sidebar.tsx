@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Project } from '../lib/types';
 
 interface SidebarProps {
@@ -7,10 +8,12 @@ interface SidebarProps {
 }
 
 export function Sidebar({ projects, activeProjectId }: SidebarProps) {
+  const { t } = useTranslation();
+
   return (
     <aside className="w-64 bg-gray-50 border-r border-gray-200 p-4 flex flex-col gap-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-wider">Projects</h2>
+        <h2 className="text-sm font-semibold text-gray-500 uppercase tracking-wider">{t('sidebar.projects')}</h2>
         <span className="text-xs text-gray-400">{projects.length}</span>
       </div>
       <nav className="flex flex-col gap-1">
