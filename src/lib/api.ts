@@ -2,8 +2,31 @@ import { Project, Task, Member, Comment } from './types';
 
 const API_BASE = '/api';
 
+let tokenPromise: Promise<string> | null = null;
+
+async function ensureToken(): Promise<string> {
+  const existing = localStorage.getItem('waypoint_token');
+  if (existing) return existing;
+
+  if (!tokenPromise) {
+    tokenPromise = fetch(`${API_BASE}/auth/dev-token`)
+      .then(async (res) => {
+        if (!res.ok) throw new Error('Failed to fetch dev token');
+        const { data } = await res.json();
+        localStorage.setItem('waypoint_token', data.token);
+        return data.token as string;
+      })
+      .catch((err) => {
+        tokenPromise = null;
+        throw err;
+      });
+  }
+
+  return tokenPromise;
+}
+
 async function request<T>(path: string, options?: RequestInit): Promise<T> {
-  const token = localStorage.getItem('waypoint_token') || 'demo-token';
+  const token = await ensureToken();
   const response = await fetch(`${API_BASE}${path}`, {
     ...options,
     headers: {
