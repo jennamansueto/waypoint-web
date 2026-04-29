@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres"
+  },
+  "sidebar": {
+    "projects": "Projets"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Aperçu de tous les projets",
+    "loadingProjects": "Chargement des projets...",
+    "noProjectsTitle": "Aucun projet pour le moment",
+    "noProjectsSubtitle": "Créez votre premier projet pour commencer.",
+    "created": "Créé le {{date}}"
+  },
+  "projectBoard": {
+    "title": "Tableau du Projet",
+    "taskCount": "{{count}} tâche au total",
+    "taskCount_other": "{{count}} tâches au total",
+    "taskCountFiltered": "{{filtered}} sur {{total}} tâche",
+    "taskCountFiltered_other": "{{filtered}} sur {{total}} tâches",
+    "loadingTasks": "Chargement des tâches...",
+    "searchPlaceholder": "Rechercher des tâches...",
+    "allPriorities": "Toutes les priorités",
+    "allAssignees": "Tous les assignés",
+    "clearFilters": "Effacer les filtres",
+    "noTasks": "Aucune tâche"
+  },
+  "columns": {
+    "todo": "À faire",
+    "in_progress": "En cours",
+    "done": "Terminé"
+  },
+  "taskDetail": {
+    "backToBoard": "Retour au tableau",
+    "loadingTask": "Chargement de la tâche...",
+    "errorPrefix": "Erreur : {{message}}",
+    "notFound": "Tâche introuvable",
+    "statusLabel": "Statut",
+    "priorityLabel": "Priorité",
+    "createdLabel": "Créé",
+    "updatedLabel": "Mis à jour",
+    "commentsTitle": "Commentaires",
+    "commentsNotImplemented": "Les commentaires ne sont pas encore implémentés."
+  },
+  "status": {
+    "todo": "À faire",
+    "in_progress": "En cours",
+    "done": "Terminé",
+    "active": "Actif",
+    "archived": "Archivé",
+    "completed": "Terminé"
+  },
+  "priority": {
+    "low": "Basse",
+    "medium": "Moyenne",
+    "high": "Haute",
+    "urgent": "Urgente"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez les préférences de votre espace de travail",
+    "general": "Général",
+    "workspaceName": "Nom de l'espace de travail",
+    "appearance": "Apparence",
+    "theme": "Thème",
+    "darkModeComingSoon": "Mode sombre bientôt disponible.",
+    "language": "Langue",
+    "languageDescription": "Sélectionnez votre langue préférée."
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français"
+  }
+}
