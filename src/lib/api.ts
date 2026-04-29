@@ -16,9 +16,8 @@ async function ensureToken(): Promise<string> {
         localStorage.setItem('waypoint_token', data.token);
         return data.token as string;
       })
-      .catch((err) => {
+      .finally(() => {
         tokenPromise = null;
-        throw err;
       });
   }
 
