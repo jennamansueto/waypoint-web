@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres"
+  },
+  "sidebar": {
+    "projects": "Projets"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Aperçu de tous les projets",
+    "loadingProjects": "Chargement des projets...",
+    "noProjectsTitle": "Aucun projet pour le moment",
+    "noProjectsSubtitle": "Créez votre premier projet pour commencer.",
+    "created": "Créé {{date}}"
+  },
+  "projectBoard": {
+    "title": "Tableau du Projet",
+    "taskCount": "{{count}} tâche au total",
+    "taskCount_other": "{{count}} tâches au total",
+    "taskCountFiltered": "{{filtered}} sur {{total}} tâche",
+    "taskCountFiltered_other": "{{filtered}} sur {{total}} tâches",
+    "loadingTasks": "Chargement des tâches...",
+    "searchPlaceholder": "Rechercher des tâches...",
+    "allPriorities": "Toutes les priorités",
+    "allAssignees": "Tous les assignés"
+  },
+  "columns": {
+    "todo": "À Faire",
+    "in_progress": "En Cours",
+    "done": "Terminé"
+  },
+  "taskColumn": {
+    "noTasks": "Aucune tâche"
+  },
+  "taskDetail": {
+    "backToBoard": "Retour au tableau",
+    "loadingTask": "Chargement de la tâche...",
+    "errorPrefix": "Erreur : {{message}}",
+    "taskNotFound": "Tâche introuvable",
+    "status": "Statut",
+    "priority": "Priorité",
+    "created": "Créé",
+    "updated": "Mis à jour",
+    "comments": "Commentaires",
+    "commentsNotImplemented": "Les commentaires ne sont pas encore disponibles."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérer les préférences de votre espace de travail",
+    "general": "Général",
+    "workspaceName": "Nom de l'Espace de Travail",
+    "appearance": "Apparence",
+    "theme": "Thème",
+    "darkModeComingSoon": "Mode sombre bientôt disponible.",
+    "language": "Langue",
+    "languageDescription": "Sélectionnez votre langue préférée pour l'interface.",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "fr": "Français"
+    }
+  },
+  "status": {
+    "todo": "À Faire",
+    "in_progress": "En Cours",
+    "done": "Terminé",
+    "active": "Actif",
+    "archived": "Archivé",
+    "completed": "Terminé"
+  },
+  "priority": {
+    "low": "Basse",
+    "medium": "Moyenne",
+    "high": "Haute",
+    "urgent": "Urgent"
+  }
+}

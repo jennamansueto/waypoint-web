@@ -33,6 +33,7 @@ describe('api client', () => {
   });
 
   it('throws on non-ok responses', async () => {
+    localStorage.setItem('waypoint_token', 'test-jwt-token');
     mockFetch.mockResolvedValueOnce({
       ok: false,
       status: 401,

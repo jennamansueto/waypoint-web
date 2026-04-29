@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "settings": "Configuración"
+  },
+  "sidebar": {
+    "projects": "Proyectos"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de todos los proyectos",
+    "loadingProjects": "Cargando proyectos...",
+    "noProjectsTitle": "Aún no hay proyectos",
+    "noProjectsSubtitle": "Crea tu primer proyecto para comenzar.",
+    "created": "Creado {{date}}"
+  },
+  "projectBoard": {
+    "title": "Tablero del Proyecto",
+    "taskCount": "{{count}} tarea en total",
+    "taskCount_other": "{{count}} tareas en total",
+    "taskCountFiltered": "{{filtered}} de {{total}} tarea",
+    "taskCountFiltered_other": "{{filtered}} de {{total}} tareas",
+    "loadingTasks": "Cargando tareas...",
+    "searchPlaceholder": "Buscar tareas...",
+    "allPriorities": "Todas las prioridades",
+    "allAssignees": "Todos los asignados"
+  },
+  "columns": {
+    "todo": "Por Hacer",
+    "in_progress": "En Progreso",
+    "done": "Hecho"
+  },
+  "taskColumn": {
+    "noTasks": "Sin tareas"
+  },
+  "taskDetail": {
+    "backToBoard": "Volver al tablero",
+    "loadingTask": "Cargando tarea...",
+    "errorPrefix": "Error: {{message}}",
+    "taskNotFound": "Tarea no encontrada",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "created": "Creado",
+    "updated": "Actualizado",
+    "comments": "Comentarios",
+    "commentsNotImplemented": "Los comentarios aún no están implementados."
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona las preferencias de tu espacio de trabajo",
+    "general": "General",
+    "workspaceName": "Nombre del Espacio de Trabajo",
+    "appearance": "Apariencia",
+    "theme": "Tema",
+    "darkModeComingSoon": "Modo oscuro próximamente.",
+    "language": "Idioma",
+    "languageDescription": "Selecciona tu idioma preferido para la interfaz.",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "fr": "Français"
+    }
+  },
+  "status": {
+    "todo": "Por Hacer",
+    "in_progress": "En Progreso",
+    "done": "Hecho",
+    "active": "Activo",
+    "archived": "Archivado",
+    "completed": "Completado"
+  },
+  "priority": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "urgent": "Urgente"
+  }
+}
