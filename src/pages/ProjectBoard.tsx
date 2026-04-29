@@ -26,7 +26,7 @@ export function ProjectBoard() {
   const filtered = useMemo(() => {
     const query = filters.search.toLowerCase();
     return tasks.filter((task) => {
-      if (query && !task.title.toLowerCase().includes(query) && !task.description.toLowerCase().includes(query)) return false;
+      if (query && !task.title.toLowerCase().includes(query) && !(task.description || '').toLowerCase().includes(query)) return false;
       if (filters.priority && task.priority !== filters.priority) return false;
       if (filters.assigneeId && task.assignee_id !== filters.assigneeId) return false;
       return true;
