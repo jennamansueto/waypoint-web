@@ -1,18 +1,20 @@
 import { Link, useLocation } from 'react-router-dom';
-
-const navItems = [
-  { path: '/', label: 'Dashboard' },
-  { path: '/settings', label: 'Settings' },
-];
+import { useTranslation } from 'react-i18next';
 
 export function Header() {
   const location = useLocation();
+  const { t } = useTranslation();
+
+  const navItems = [
+    { path: '/', label: t('nav.dashboard') },
+    { path: '/settings', label: t('nav.settings') },
+  ];
 
   return (
     <header className="bg-white border-b border-gray-200 px-6 py-3 flex items-center justify-between">
       <div className="flex items-center gap-6">
         <Link to="/" className="text-xl font-bold text-brand-700">
-          Waypoint
+          {t('brand')}
         </Link>
         <nav className="flex gap-1">
           {navItems.map((item) => (

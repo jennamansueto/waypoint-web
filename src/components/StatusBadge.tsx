@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next';
+
 interface StatusBadgeProps {
   status: string;
 }
@@ -11,19 +13,14 @@ const statusStyles: Record<string, string> = {
   completed: 'bg-blue-100 text-blue-700',
 };
 
-const statusLabels: Record<string, string> = {
-  todo: 'To Do',
-  in_progress: 'In Progress',
-  done: 'Done',
-  active: 'Active',
-  archived: 'Archived',
-  completed: 'Completed',
-};
-
 export function StatusBadge({ status }: StatusBadgeProps) {
+  const { t } = useTranslation();
+
+  const label = t(`status.${status}`, status);
+
   return (
     <span className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-medium ${statusStyles[status] || 'bg-gray-100 text-gray-600'}`}>
-      {statusLabels[status] || status}
+      {label}
     </span>
   );
 }

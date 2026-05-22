@@ -1,0 +1,67 @@
+{
+  "brand": "Waypoint",
+  "nav": {
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  },
+  "sidebar": {
+    "projects": "Projects"
+  },
+  "status": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "done": "Done",
+    "active": "Active",
+    "archived": "Archived",
+    "completed": "Completed"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of all projects",
+    "loading": "Loading projects...",
+    "emptyTitle": "No projects yet",
+    "emptySubtitle": "Create your first project to get started."
+  },
+  "projectBoard": {
+    "title": "Project Board",
+    "taskCount_one": "{{count}} task total",
+    "taskCount_other": "{{count}} tasks total",
+    "loading": "Loading tasks..."
+  },
+  "projectCard": {
+    "created": "Created {{date}}"
+  },
+  "taskColumn": {
+    "empty": "No tasks"
+  },
+  "taskDetail": {
+    "loading": "Loading task...",
+    "error": "Error: {{message}}",
+    "notFound": "Task not found",
+    "backToBoard": "← Back to board",
+    "status": "Status",
+    "priority": "Priority",
+    "created": "Created",
+    "updated": "Updated",
+    "comments": "Comments",
+    "commentsPlaceholder": "Comments are not yet implemented."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace preferences",
+    "general": "General",
+    "workspaceName": "Workspace Name",
+    "defaultWorkspace": "Waypoint Team",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "darkModeSoon": "Dark mode coming soon.",
+    "language": "Language",
+    "languageDescription": "Select your preferred language."
+  }
+}
