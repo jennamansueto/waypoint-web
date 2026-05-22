@@ -1,0 +1,72 @@
+{
+  "common": {
+    "waypoint": "Waypoint",
+    "loading": "Chargement...",
+    "error": "Erreur : {{message}}",
+    "created": "Créé",
+    "updated": "Mis à jour"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres"
+  },
+  "sidebar": {
+    "projects": "Projets"
+  },
+  "status": {
+    "todo": "À faire",
+    "in_progress": "En cours",
+    "done": "Terminé",
+    "active": "Actif",
+    "archived": "Archivé",
+    "completed": "Terminé"
+  },
+  "priority": {
+    "low": "Basse",
+    "medium": "Moyenne",
+    "high": "Haute",
+    "urgent": "Urgente"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Vue d'ensemble de tous les projets",
+    "loadingProjects": "Chargement des projets...",
+    "noProjectsTitle": "Aucun projet pour le moment",
+    "noProjectsMessage": "Créez votre premier projet pour commencer."
+  },
+  "projectBoard": {
+    "title": "Tableau du projet",
+    "taskCount_one": "{{count}} tâche au total",
+    "taskCount_other": "{{count}} tâches au total",
+    "loadingTasks": "Chargement des tâches..."
+  },
+  "taskColumn": {
+    "noTasks": "Aucune tâche"
+  },
+  "taskDetail": {
+    "loadingTask": "Chargement de la tâche...",
+    "notFound": "Tâche introuvable",
+    "backToBoard": "Retour au tableau",
+    "status": "Statut",
+    "priority": "Priorité",
+    "comments": "Commentaires",
+    "commentsNotImplemented": "Les commentaires ne sont pas encore disponibles."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez les préférences de votre espace de travail",
+    "general": "Général",
+    "workspaceName": "Nom de l'espace de travail",
+    "workspaceDefault": "Équipe Waypoint",
+    "appearance": "Apparence",
+    "theme": "Thème",
+    "darkModeComingSoon": "Le mode sombre arrive bientôt.",
+    "language": "Langue",
+    "languageDescription": "Sélectionnez votre langue préférée.",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "fr": "Français"
+    }
+  }
+}
