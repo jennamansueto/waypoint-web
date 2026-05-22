@@ -1,28 +1,30 @@
+import { useTranslation } from 'react-i18next';
 import { useParams } from 'react-router-dom';
 import { useTasks } from '../hooks/useTasks';
 import { TaskColumn } from '../components/TaskColumn';
 
-const columns = [
-  { status: 'todo', title: 'To Do' },
-  { status: 'in_progress', title: 'In Progress' },
-  { status: 'done', title: 'Done' },
-];
-
 export function ProjectBoard() {
   const { projectId } = useParams<{ projectId: string }>();
   const { tasks, loading, error } = useTasks(projectId!);
+  const { t } = useTranslation();
+
+  const columns = [
+    { status: 'todo', title: t('status.todo') },
+    { status: 'in_progress', title: t('status.in_progress') },
+    { status: 'done', title: t('status.done') },
+  ];
 
   return (
     <div className="p-6">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-gray-900">Project Board</h1>
+        <h1 className="text-2xl font-bold text-gray-900">{t('projectBoard.title')}</h1>
         <p className="mt-1 text-sm text-gray-500">
-          {tasks.length} task{tasks.length !== 1 ? 's' : ''} total
+          {t('projectBoard.taskCount', { count: tasks.length })}
         </p>
       </div>
 
       {loading && (
-        <div className="text-sm text-gray-500">Loading tasks...</div>
+        <div className="text-sm text-gray-500">{t('projectBoard.loadingTasks')}</div>
       )}
 
       {error && (

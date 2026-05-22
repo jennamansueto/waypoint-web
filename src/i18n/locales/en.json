@@ -1,0 +1,71 @@
+{
+  "common": {
+    "waypoint": "Waypoint",
+    "loading": "Loading...",
+    "error": "Error: {{message}}",
+    "created": "Created",
+    "updated": "Updated"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "settings": "Settings"
+  },
+  "sidebar": {
+    "projects": "Projects"
+  },
+  "status": {
+    "todo": "To Do",
+    "in_progress": "In Progress",
+    "done": "Done",
+    "active": "Active",
+    "archived": "Archived",
+    "completed": "Completed"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of all projects",
+    "loadingProjects": "Loading projects...",
+    "noProjectsTitle": "No projects yet",
+    "noProjectsMessage": "Create your first project to get started."
+  },
+  "projectBoard": {
+    "title": "Project Board",
+    "taskCount_one": "{{count}} task total",
+    "taskCount_other": "{{count}} tasks total",
+    "loadingTasks": "Loading tasks..."
+  },
+  "taskColumn": {
+    "noTasks": "No tasks"
+  },
+  "taskDetail": {
+    "loadingTask": "Loading task...",
+    "notFound": "Task not found",
+    "backToBoard": "Back to board",
+    "status": "Status",
+    "priority": "Priority",
+    "comments": "Comments",
+    "commentsNotImplemented": "Comments are not yet implemented."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your workspace preferences",
+    "general": "General",
+    "workspaceName": "Workspace Name",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "darkModeComingSoon": "Dark mode coming soon.",
+    "language": "Language",
+    "languageDescription": "Select your preferred language.",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "fr": "Français"
+    }
+  }
+}

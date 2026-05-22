@@ -1,21 +1,23 @@
 import { Link, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
-const navItems = [
-  { path: '/', label: 'Dashboard' },
-  { path: '/settings', label: 'Settings' },
+const navKeys = [
+  { path: '/', labelKey: 'nav.dashboard' },
+  { path: '/settings', labelKey: 'nav.settings' },
 ];
 
 export function Header() {
   const location = useLocation();
+  const { t } = useTranslation();
 
   return (
     <header className="bg-white border-b border-gray-200 px-6 py-3 flex items-center justify-between">
       <div className="flex items-center gap-6">
         <Link to="/" className="text-xl font-bold text-brand-700">
-          Waypoint
+          {t('common.waypoint')}
         </Link>
         <nav className="flex gap-1">
-          {navItems.map((item) => (
+          {navKeys.map((item) => (
             <Link
               key={item.path}
               to={item.path}
@@ -25,7 +27,7 @@ export function Header() {
                   : 'text-gray-600 hover:text-gray-900 hover:bg-gray-50'
               }`}
             >
-              {item.label}
+              {t(item.labelKey)}
             </Link>
           ))}
         </nav>
