@@ -39,7 +39,7 @@ export function ProjectBoard() {
             key={col.status}
             title={col.title}
             status={col.status}
-            tasks={tasks.filter((t) => t.status === col.status)}
+            tasks={tasks.filter((task) => task.status === col.status)}
           />
         ))}
       </div>

@@ -46,7 +46,7 @@ export function Settings() {
                   key={lang.code}
                   onClick={() => i18n.changeLanguage(lang.code)}
                   className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                    i18n.language === lang.code
+                    i18n.resolvedLanguage === lang.code
                       ? 'bg-brand-500 text-white'
                       : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                   }`}
