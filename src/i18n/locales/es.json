@@ -1,0 +1,66 @@
+{
+  "brand": "Waypoint",
+  "nav": {
+    "dashboard": "Panel",
+    "settings": "Configuración"
+  },
+  "sidebar": {
+    "projects": "Proyectos"
+  },
+  "status": {
+    "todo": "Por hacer",
+    "in_progress": "En progreso",
+    "done": "Hecho",
+    "active": "Activo",
+    "archived": "Archivado",
+    "completed": "Completado"
+  },
+  "priority": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "urgent": "Urgente"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de todos los proyectos",
+    "loading": "Cargando proyectos...",
+    "emptyTitle": "Aún no hay proyectos",
+    "emptySubtitle": "Crea tu primer proyecto para comenzar."
+  },
+  "projectBoard": {
+    "title": "Tablero del proyecto",
+    "taskCount_one": "{{count}} tarea en total",
+    "taskCount_other": "{{count}} tareas en total",
+    "loading": "Cargando tareas..."
+  },
+  "projectCard": {
+    "created": "Creado {{date}}"
+  },
+  "taskColumn": {
+    "empty": "Sin tareas"
+  },
+  "taskDetail": {
+    "loading": "Cargando tarea...",
+    "error": "Error: {{message}}",
+    "notFound": "Tarea no encontrada",
+    "backToBoard": "← Volver al tablero",
+    "status": "Estado",
+    "priority": "Prioridad",
+    "created": "Creado",
+    "updated": "Actualizado",
+    "comments": "Comentarios",
+    "commentsPlaceholder": "Los comentarios aún no están implementados."
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Administra las preferencias de tu espacio de trabajo",
+    "general": "General",
+    "workspaceName": "Nombre del espacio de trabajo",
+    "appearance": "Apariencia",
+    "theme": "Tema",
+    "darkModeSoon": "Modo oscuro próximamente.",
+    "language": "Idioma",
+    "languageDescription": "Selecciona tu idioma preferido."
+  }
+}
